@@ -44,28 +44,30 @@ export function Landing() {
 
 function LandingHeader() {
   return (
-    <header className="sticky top-0 z-40 backdrop-blur-xl border-b border-edge" style={{ background: "var(--overlay)" }}>
-      <div className="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between gap-3">
-        <Logo withTag />
-        <nav className="hidden md:flex items-center gap-7 text-sm text-t2">
-          <a href="#how" className="hover:text-t1 transition-colors">
-            How it works
-          </a>
-          <a href="#compare" className="hover:text-t1 transition-colors">
-            Compare
-          </a>
-          <a href="#architecture" className="hover:text-t1 transition-colors">
-            Architecture
-          </a>
-        </nav>
-        <div className="flex items-center gap-2">
-          <ThemeToggle />
-          <Link to="/app" className="btn-primary">
-            Launch App
-          </Link>
+    <div className="sticky top-0 z-40 px-4 pt-4">
+      <div className="max-w-6xl mx-auto">
+        <div className="flex items-center justify-between gap-3 rounded-2xl border border-edge bg-card/80 backdrop-blur-xl pl-4 pr-2.5 py-2 shadow-[0_6px_24px_-16px_rgba(17,19,20,0.35)]">
+          <Logo withTag />
+          <nav className="hidden md:flex items-center gap-7 text-sm text-t2">
+            <a href="#how" className="hover:text-t1 transition-colors">
+              How it works
+            </a>
+            <a href="#compare" className="hover:text-t1 transition-colors">
+              Compare
+            </a>
+            <a href="#architecture" className="hover:text-t1 transition-colors">
+              Architecture
+            </a>
+          </nav>
+          <div className="flex items-center gap-2">
+            <ThemeToggle />
+            <Link to="/app" className="btn-primary">
+              Launch App
+            </Link>
+          </div>
         </div>
       </div>
-    </header>
+    </div>
   );
 }
 

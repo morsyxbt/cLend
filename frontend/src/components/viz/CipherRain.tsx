@@ -22,14 +22,14 @@ export function CipherRain({ className = "", opacity = 0.5 }: { className?: stri
     let rows = 0;
     // theme-aware glyph colors, re-read when data-theme flips
     let glyphRgb = "103, 132, 187";
-    let goldColor = "rgba(242, 193, 78, 0.55)";
+    let goldColor = "rgba(255, 210, 8, 0.55)";
     function readColors() {
       // Follow the nearest data-theme ancestor, not the document root: the hero
       // terminal and final CTA pin themselves dark, and the rain must match them.
       const scope = canvas?.closest("[data-theme]") as HTMLElement | null;
       const light = (scope?.dataset.theme ?? document.documentElement.dataset.theme) === "light";
       glyphRgb = light ? "71, 88, 110" : "103, 132, 187";
-      goldColor = light ? "rgba(169, 122, 16, 0.5)" : "rgba(242, 193, 78, 0.55)";
+      goldColor = light ? "rgba(184, 137, 12, 0.55)" : "rgba(255, 210, 8, 0.55)";
     }
     const themeObserver = new MutationObserver(() => {
       readColors();

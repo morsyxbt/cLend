@@ -16,8 +16,8 @@ export function LogoMark({ size = 34 }: { size?: number }) {
     <svg width={size} height={size} viewBox={`0 0 ${size} ${size}`} className="shrink-0">
       <defs>
         <linearGradient id="logo-bit" x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0%" stopColor="#ffd96a" />
-          <stop offset="100%" stopColor="#eaa63c" />
+          <stop offset="0%" stopColor="#ffe052" />
+          <stop offset="100%" stopColor="#f0b800" />
         </linearGradient>
       </defs>
       <rect width={size} height={size} rx={size * 0.26} fill="#0a0f1a" stroke="var(--edge)" />

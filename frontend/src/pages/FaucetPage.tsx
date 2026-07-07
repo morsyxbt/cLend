@@ -18,7 +18,7 @@ export function FaucetPage() {
           { n: "3", t: "Wrap", d: "Balance becomes encrypted ERC-7984" },
         ].map((s) => (
           <div key={s.n} className="panel p-4">
-            <div className="w-7 h-7 rounded-full bg-gradient-to-br from-[#ffd96a] to-[#eaa63c] text-ink font-black grid place-items-center mx-auto mb-2 text-xs shadow-[0_4px_14px_-4px_rgba(247,201,72,0.6)]">
+            <div className="w-7 h-7 rounded-full bg-gradient-to-br from-[#ffe052] to-[#f0b800] text-ink font-black grid place-items-center mx-auto mb-2 text-xs shadow-[0_4px_14px_-4px_rgba(255,210,8,0.6)]">
               {s.n}
             </div>
             <div className="font-bold">{s.t}</div>
