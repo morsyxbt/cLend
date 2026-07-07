@@ -7,8 +7,8 @@ seeing your numbers** — the only value ever made public per position is a sing
 Built on the [Zama Protocol](https://docs.zama.org/protocol) (FHEVM v0.11) for the **Zama Developer Program Mainnet
 Season 3 — Builder Track**.
 
-- **Live app:** [https://c-lend.vercel.app](https://c-lend.vercel.app)
-- **Source:** [github.com/0xaltace/cLend](https://github.com/0xaltace/cLend)
+- **Live app:** [https://c-lend.vercel.app](https://clend.vercel.app)
+- **Source:** [github.com/0xaltace/cLend](https://github.com/morsyxbt/cLend)
 - **Network:** Ethereum Sepolia testnet
 - **Assets:** 7 markets on official Zama Confidential Wrappers Registry tokens
 
